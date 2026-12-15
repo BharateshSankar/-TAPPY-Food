@@ -144,11 +144,16 @@ public class User
 
 
 	@Override
-	public String toString() {
-		return "User [userId=" + userId + ", userName=" + userName + ", email=" + email + ", password=" + password
-				+ ", address=" + address + ", role=" + role + ", createdDate=" + createdDate + ", lastLoginDate="
-				+ lastLoginDate + "]";
-	}
+	@Override
+    public String toString() {
+        return "User [userId=" + userId
+                + ", userName=" + userName
+                + ", email=" + email
+                + ", address=" + address
+                + ", role=" + role
+                + ", createdDate=" + createdDate
+                + ", lastLoginDate=" + lastLoginDate + "]";
+    }
 	
 	
 
