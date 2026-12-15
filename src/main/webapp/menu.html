@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TAPPY Food - Menu</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f7f4ed;
+            color: #333;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #17324d;
+            color: white;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #e9c46a;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .nav-links a:hover {
+            color: #e9c46a;
+        }
+
+        /* Header */
+        .menu-header {
+            text-align: center;
+            padding: 40px 20px 25px;
+        }
+
+        .menu-header h1 {
+            color: #17324d;
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .menu-header p {
+            color: #666;
+            font-size: 17px;
+        }
+
+        /* Menu Container */
+        .menu-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 20px auto 50px;
+
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        /* Menu Card */
+        .menu-card {
+            background-color: white;
+            border: 1px solid #e5e0d5;
+            border-radius: 12px;
+            overflow: hidden;
+
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+
+            transition: transform 0.3s ease,
+                        box-shadow 0.3s ease;
+        }
+
+        .menu-card:hover {
+            transform: translateY(-5px);
+
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Food Image */
+        .menu-card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+        }
+
+        /* Menu Information */
+        .menu-info {
+            padding: 18px;
+        }
+
+        .menu-info h2 {
+            color: #17324d;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .menu-details {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .price {
+            color: #2a9d8f;
+            font-size: 19px;
+            font-weight: bold;
+        }
+
+        .rating {
+            background-color: #2a9d8f;
+            color: white;
+            padding: 5px 9px;
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        .description {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        /* Add To Cart Button */
+        .add-cart {
+            width: 100%;
+            padding: 11px;
+
+            border: none;
+            border-radius: 6px;
+
+            background-color: #e9c46a;
+            color: #17324d;
+
+            font-size: 15px;
+            font-weight: bold;
+
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .add-cart:hover {
+            background-color: #f4b942;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+
+            .navbar {
+                padding: 15px 20px;
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .nav-links {
+                gap: 15px;
+            }
+
+            .menu-header h1 {
+                font-size: 30px;
+            }
+
+            .menu-container {
+                width: 92%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+
+        <div class="logo">
+            TAPPY Food
+        </div>
+
+        <div class="nav-links">
+            <a href="home.html">Home</a>
+            <a href="restaurant.html">Restaurants</a>
+            <a href="menu.html">Menu</a>
+            <a href="cart.html">Cart</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Header -->
+    <section class="menu-header">
+
+        <h1>Our Menu</h1>
+
+        <p>
+            Choose your favourite food and enjoy delicious meals
+        </p>
+
+    </section>
+
+
+    <!-- Menu Cards -->
+    <section class="menu-container">
+
+
+        <!-- Masala Dosa -->
+        <div class="menu-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=800&q=80"
+                alt="Masala Dosa">
+
+            <div class="menu-info">
+
+                <h2>Masala Dosa</h2>
+
+                <div class="menu-details">
+
+                    <span class="price">
+                        ₹80
+                    </span>
+
+                    <span class="rating">
+                        ⭐ 4.5
+                    </span>
+
+                </div>
+
+                <p class="description">
+                    Crispy South Indian dosa served with
+                    delicious potato masala, sambar and chutney.
+                </p>
+
+                <button class="add-cart">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Paneer Butter Masala -->
+        <div class="menu-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=800&q=80"
+                alt="Paneer Butter Masala">
+
+            <div class="menu-info">
+
+                <h2>Paneer Butter Masala</h2>
+
+                <div class="menu-details">
+
+                    <span class="price">
+                        ₹180
+                    </span>
+
+                    <span class="rating">
+                        ⭐ 4.7
+                    </span>
+
+                </div>
+
+                <p class="description">
+                    Soft paneer cooked in a rich,
+                    creamy and flavorful tomato gravy.
+                </p>
+
+                <button class="add-cart">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Veg Burger -->
+        <div class="menu-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1520072959219-c595dc870360?auto=format&fit=crop&w=800&q=80"
+                alt="Veg Burger">
+
+            <div class="menu-info">
+
+                <h2>Veg Burger</h2>
+
+                <div class="menu-details">
+
+                    <span class="price">
+                        ₹120
+                    </span>
+
+                    <span class="rating">
+                        ⭐ 4.3
+                    </span>
+
+                </div>
+
+                <p class="description">
+                    Delicious crispy vegetable patty
+                    with fresh vegetables and creamy sauce.
+                </p>
+
+                <button class="add-cart">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Margherita Pizza -->
+        <div class="menu-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=80"
+                alt="Margherita Pizza">
+
+            <div class="menu-info">
+
+                <h2>Margherita Pizza</h2>
+
+                <div class="menu-details">
+
+                    <span class="price">
+                        ₹220
+                    </span>
+
+                    <span class="rating">
+                        ⭐ 4.6
+                    </span>
+
+                </div>
+
+                <p class="description">
+                    Classic Italian pizza topped with
+                    mozzarella cheese, tomato and fresh basil.
+                </p>
+
+                <button class="add-cart">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- White Sauce Pasta -->
+        <div class="menu-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&w=800&q=80"
+                alt="White Sauce Pasta">
+
+            <div class="menu-info">
+
+                <h2>White Sauce Pasta</h2>
+
+                <div class="menu-details">
+
+                    <span class="price">
+                        ₹160
+                    </span>
+
+                    <span class="rating">
+                        ⭐ 4.4
+                    </span>
+
+                </div>
+
+                <p class="description">
+                    Creamy pasta prepared with white sauce,
+                    vegetables and Italian herbs.
+                </p>
+
+                <button class="add-cart">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Veg Fried Rice -->
+        <div class="menu-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=800&q=80"
+                alt="Veg Fried Rice">
+
+            <div class="menu-info">
+
+                <h2>Veg Fried Rice</h2>
+
+                <div class="menu-details">
+
+                    <span class="price">
+                        ₹140
+                    </span>
+
+                    <span class="rating">
+                        ⭐ 4.5
+                    </span>
+
+                </div>
+
+                <p class="description">
+                    Fragrant fried rice loaded with fresh
+                    vegetables and delicious Asian flavors.
+                </p>
+
+                <button class="add-cart">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Chocolate Cake -->
+        <div class="menu-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80"
+                alt="Chocolate Cake">
+
+            <div class="menu-info">
+
+                <h2>Chocolate Cake</h2>
+
+                <div class="menu-details">
+
+                    <span class="price">
+                        ₹110
+                    </span>
+
+                    <span class="rating">
+                        ⭐ 4.8
+                    </span>
+
+                </div>
+
+                <p class="description">
+                    Soft and moist chocolate cake
+                    topped with rich chocolate cream.
+                </p>
+
+                <button class="add-cart">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+
+        
+
+
+    </section>
+
+</body>
+</html>

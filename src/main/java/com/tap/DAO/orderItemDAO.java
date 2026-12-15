@@ -1,0 +1,19 @@
+package com.tap.DAO;
+
+import java.util.List;
+import com.tap.model.OrderItem;
+
+public interface orderItemDAO {
+
+    void addOrderItem(OrderItem orderItem);
+
+    OrderItem getOrderItem(int orderItemId);
+
+    List<OrderItem> getAllOrderItems();
+
+    List<OrderItem> getOrderItemsByOrder(int orderId);
+
+    void updateOrderItem(OrderItem orderItem);
+
+    void deleteOrderItem(int orderItemId);
+}

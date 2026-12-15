@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TAPPY Food - Order Confirmation</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f7f4ed;
+            color: #17324d;
+            min-height: 100vh;
+        }
+
+        /* Navbar */
+
+        .navbar {
+            background-color: #17324d;
+            color: white;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* Main Container */
+
+        .container {
+            width: 90%;
+            max-width: 850px;
+            margin: 50px auto;
+        }
+
+        /* Success Card */
+
+        .success-card {
+            background-color: white;
+            border-radius: 12px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .success-icon {
+            width: 75px;
+            height: 75px;
+            background-color: #e8f5e9;
+            color: #2e7d32;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 40px;
+            margin: 0 auto 20px;
+        }
+
+        .success-card h1 {
+            color: #17324d;
+            margin-bottom: 10px;
+        }
+
+        .success-card p {
+            color: #666;
+            font-size: 16px;
+        }
+
+       
+        /* Buttons */
+
+        .buttons {
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .btn {
+            padding: 13px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+            border: none;
+        }
+
+        .home-btn {
+            background-color: #17324d;
+            color: white;
+        }
+
+        .home-btn:hover {
+            background-color: #0f2538;
+        }
+
+        .orders-btn {
+            background-color: #f1ede4;
+            color: #17324d;
+            border: 1px solid #17324d;
+        }
+
+        .orders-btn:hover {
+            background-color: #17324d;
+            color: white;
+        }
+
+        /* Footer */
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #777;
+            font-size: 14px;
+        }
+
+        /* Mobile */
+
+        @media (max-width: 600px) {
+
+            .navbar {
+                padding: 15px 5%;
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .nav-links {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .container {
+                width: 92%;
+                margin: 30px auto;
+            }
+
+            .success-card {
+                padding: 30px 20px;
+            }
+
+            .order-details {
+                padding: 20px;
+            }
+
+            .detail-row {
+                font-size: 14px;
+            }
+
+            .buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            TAPPY FOOD
+        </div>
+
+        <div class="nav-links">
+            <a href="restaurant">Home</a>
+            <a href="restaurant">Restaurants</a>
+            <a href="cart.jsp">Cart</a>
+            <a href="profile.jsp">Profile</a>
+        </div>
+
+    </nav>
+
+
+    <!-- Main Content -->
+
+    <div class="container">
+
+        <!-- Success Message -->
+
+        <div class="success-card">
+
+            <div class="success-icon">
+                ✓
+            </div>
+
+            <h1>Order Placed Successfully!</h1>
+
+            <p>
+                Thank you for ordering with TAPPY Food.
+            </p>
+
+            <p>
+                Your delicious food is on its way!
+            </p>
+
+        </div>
+
+
+      
+            <!-- Buttons -->
+
+            <div class="buttons">
+
+                <a href="restaurant" class="btn home-btn">
+                    🛒 Continue Order
+                </a>
+
+                <a href="myOrders" class="btn orders-btn">
+                    View My Orders
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+
+    <footer>
+        © 2026 TAPPY Food. All Rights Reserved.
+    </footer>
+
+</body>
+
+</html>
