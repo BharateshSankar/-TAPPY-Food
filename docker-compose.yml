@@ -1,0 +1,35 @@
+services:
+  mysql:
+    image: mysql:9.0
+    container_name: tappy-mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: tap_foods
+    ports:
+      - "3307:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./tap_foods_backup.sql:/docker-entrypoint-initdb.d/tap_foods_backup.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost -uroot -p\"$$MYSQL_ROOT_PASSWORD\""]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build: .
+    container_name: tappy-food-app
+    restart: always
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      TAPPY_DB_URL: ${TAPPY_DB_URL}
+      TAPPY_DB_USER: ${TAPPY_DB_USER}
+      TAPPY_DB_PASSWORD: ${TAPPY_DB_PASSWORD}
+    ports:
+      - "8081:8080"
+
+volumes:
+  mysql_data:

@@ -144,7 +144,6 @@ public class User
 
 
 	@Override
-	@Override
     public String toString() {
         return "User [userId=" + userId
                 + ", userName=" + userName
